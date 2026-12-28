@@ -1,0 +1,197 @@
+<div style="text-align:center;"><img alt="Weekly freelance planning workflow with a paper planner, calendar blocks and a laptop" height="675" src="https://gyeu9551.github.io/ainote/img/blogger-1228-pm/weekly-freelance-planning-ai-workflow.jpg" style="max-width:100%;height:auto;" width="1200" /></div>
+<p>A freelancer's week rarely falls apart because of one big problem. It falls apart in small ways: three clients assume you are free on Tuesday, a task you promised on Monday is still open on Thursday, and a new project arrives just as the week is already full. Weekly planning is how you catch that before it happens — and a free AI chat can turn it into a fifteen-minute routine instead of an hour of guessing.</p>
+<p>This workflow is not about making a perfect schedule. It is about knowing your real capacity for the week <em>before</em> you say yes to new work.</p>
+<h2>What AI should — and should not — decide</h2>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Who does it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Listing fixed calls, deadlines, and appointments</td>
+<td>You</td>
+</tr>
+<tr>
+<td>Estimating how many hours you actually have free</td>
+<td>You</td>
+</tr>
+<tr>
+<td>Arranging tasks into a day-by-day plan</td>
+<td>AI</td>
+</tr>
+<tr>
+<td>Grouping similar tasks and suggesting an order</td>
+<td>AI</td>
+</tr>
+<tr>
+<td>Pointing out that the week is overloaded</td>
+<td>AI</td>
+</tr>
+<tr>
+<td>Choosing your priorities</td>
+<td>You</td>
+</tr>
+<tr>
+<td>Accepting or declining new work</td>
+<td>You</td>
+</tr>
+<tr>
+<td>Inventing deadlines, clients, or tasks</td>
+<td>Nobody</td>
+</tr>
+</tbody>
+</table>
+<p>The model is good at structure: moving dozens of small items into a calm, readable week. It knows nothing about your energy, your client relationships, or how long your work really takes. Keep those in your own hands.</p>
+<h2>Step 1 — Collect the raw material in one list</h2>
+<p>Before you open the chat, spend five minutes writing everything down in one place. Do not sort or judge while you write; you are just emptying your head and your notes app.</p>
+<p>A simple list works:</p>
+<ul>
+<li><strong>Fixed commitments</strong> — calls, meetings, appointments, and hard deadlines, with day and time</li>
+<li><strong>Open projects</strong> — for each one, the single next deliverable (not the whole project)</li>
+<li><strong>Loose ends</strong> — invoices to send, replies owed, small admin tasks</li>
+<li><strong>Personal blocks</strong> — school run, gym, rest, anything that protects the rest of the week</li>
+</ul>
+<p>If you use a calendar, open it beside the list. Anything already on the calendar is a fixed commitment, not a task to be scheduled.</p>
+<h2>Step 2 — Write down your real available hours</h2>
+<p>This is the step most people skip, and it is the one that makes the whole workflow work.</p>
+<p>Go through each weekday and write down the hours you can realistically give to client work. Subtract fixed calls, admin, and the usual interruptions. If your days vary, give a range and plan for the low end.</p>
+<p>Two useful distinctions:</p>
+<ul>
+<li><strong>Deep blocks</strong> — an hour and a half or more of uninterrupted time for writing, design, coding, and other work that needs focus</li>
+<li><strong>Shallow time</strong> — the shorter gaps around calls and errands, good for email, invoices, and small edits</li>
+</ul>
+<p>If you have never counted your hours before, do it for two or three weeks in a row. You will probably find that your available time is lower — and more consistent — than you expected.</p>
+<h2>Step 3 — Run one planning prompt</h2>
+<p>Paste the template below into any free AI chat and fill in the brackets.</p>
+<blockquote>
+<p>You are my weekly planning assistant. Below are my fixed commitments, project next steps, and the hours I actually have available this week.</p>
+<p>Fixed commitments: [day, time, item].
+Project next steps: [project — next deliverable — estimated hours].
+Loose ends: [short list].
+Available hours: [Monday 9–12, 14–17; Tuesday 10–12; …].
+Personal blocks I will not move: [list].</p>
+<p>Build a Monday–Friday plan in a table with the columns: Day | Time block | Task | Project | Why this week. Follow these rules:
+1. Fixed commitments stay exactly where they are.
+2. Put deep work in blocks of at least 90 minutes; put email, invoices, and small edits in the short gaps.
+3. Never schedule more hours than the available time I listed.
+4. If everything does not fit, say so first, then list what to defer and why — do not squeeze it in.
+5. Do not invent tasks, deadlines, or clients that are not in my list.
+6. End with a short list called "Risks this week" — what is most likely to slip and what to do about it.</p>
+</blockquote>
+<p>The "if everything does not fit" rule is the most valuable line in the prompt. It turns the output from a wish list into a capacity check.</p>
+<h2>Step 4 — Read the plan like a skeptic</h2>
+<p>AI will happily fill every hour you give it. Your job is to cut.</p>
+<ul>
+<li><strong>Check the hours.</strong> Count what the plan scheduled against what you listed. If it over-filled the week, cut the lowest-priority item now, not on Wednesday night.</li>
+<li><strong>Check the deep blocks.</strong> If a focus task landed in a one-hour gap between two calls, move it.</li>
+<li><strong>Check the "why this week."</strong> If the AI cannot justify a task, ask yourself whether it really belongs this week or is just on your mind.</li>
+<li><strong>Add a buffer.</strong> Leave one open block for overruns, urgent client requests, and the surprises every freelance week brings. A plan with no buffer is a plan that breaks the first time something goes wrong.</li>
+</ul>
+<h2>Step 5 — Decide capacity before accepting new work</h2>
+<p>Now the plan does its real job. When a new project or request arrives, you already know the answer because you can see the week in front of you.</p>
+<ul>
+<li><strong>If a suitable block is open</strong>, you can say yes — and name the day the work will actually happen.</li>
+<li><strong>If the week is full</strong>, the answer is not a vague "I'll try." It is a specific date: "I can start Monday — my current projects finish Friday."</li>
+<li><strong>If the request is a priority change</strong>, the plan tells you what to move. You choose what gets delayed, instead of silently adding another evening.</li>
+</ul>
+<p>Having a written plan makes this conversation easier with clients, because you are not saying no to them — you are saying when.</p>
+<h2>Step 6 — A ten-minute midweek check and a Friday rollover</h2>
+<p>A weekly plan is a living document, not a poster.</p>
+<p><strong>Wednesday check (10 minutes).</strong> Open the plan, mark what is done, move what slipped, and re-check the rest of the week against your calendar. If two things slipped into the same slot, decide today which one waits.</p>
+<p><strong>Friday rollover (10 minutes).</strong> Ask the AI three questions with your updated list:</p>
+<blockquote>
+<p>Here is this week's plan and what actually happened. 1) What stayed unfinished, and where should it go next week? 2) Which kind of task took longer than planned? 3) What should I change in the way I plan next week?</p>
+</blockquote>
+<p>Then paste the unfinished items into next week's raw list. The rollover takes ten minutes and prevents the slow pileup of tasks that get planned every week and never done.</p>
+<h2>Comparison: three ways to plan a freelance week</h2>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>What you get</th>
+<th>Strength</th>
+<th>Weakness</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paper planner only</td>
+<td>A handwritten weekly list</td>
+<td>Quick, quiet, no screen</td>
+<td>No automatic check of hours; easy to over-plan</td>
+<td>People with a regular, predictable week</td>
+</tr>
+<tr>
+<td>Calendar time-blocking only</td>
+<td>A calendar filled with colored blocks</td>
+<td>Clear picture of the week</td>
+<td>Moving blocks around is fiddly; conflicts are easy to miss</td>
+<td>Weeks with many calls and appointments</td>
+</tr>
+<tr>
+<td>AI plan from a prompt (this workflow)</td>
+<td>A day-by-day table with hours, projects, and risks</td>
+<td>Checks capacity, sorts deep and shallow work, flags what to defer</td>
+<td>Needs your real inputs; requires a five-minute review</td>
+<td>Freelancers juggling several clients and variable weeks</td>
+</tr>
+</tbody>
+</table>
+<p>Many freelancers combine the last two: the AI produces the draft plan, and the calendar holds the fixed commitments and the deep blocks you have committed to.</p>
+<h2>Checklist — before you accept a new project this week</h2>
+<ul>
+<li>☐ Fixed calls and hard deadlines are already in the plan</li>
+<li>☐ Only the hours I actually have available are scheduled</li>
+<li>☐ Deep-work tasks sit in blocks of at least 90 minutes</li>
+<li>☐ A buffer block is left open for overruns and urgent requests</li>
+<li>☐ Every task has a project and a reason it is this week</li>
+<li>☐ Anything that does not fit is deferred to a named date</li>
+<li>☐ No deadline, client, or task appears that I did not give the AI</li>
+<li>☐ Wednesday check and Friday rollover are on my calendar</li>
+</ul>
+<h2>Common mistakes to avoid</h2>
+<table>
+<thead>
+<tr>
+<th>Mistake</th>
+<th>Better approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Asking AI to plan without listing available hours</td>
+<td>Write the hours per day first; the plan is only as good as that number</td>
+</tr>
+<tr>
+<td>Letting AI set your priorities</td>
+<td>You choose the top three outcomes; let the AI arrange everything else around them</td>
+</tr>
+<tr>
+<td>Planning every hour of the week</td>
+<td>Reserve one buffer block for overruns and new requests</td>
+</tr>
+<tr>
+<td>Treating the plan as fixed</td>
+<td>Update it on Wednesday; roll unfinished items into Friday's review</td>
+</tr>
+<tr>
+<td>Pasting full client names and private details into a chat</td>
+<td>Use a project code or initials if the chat tool is not approved for client information</td>
+</tr>
+</tbody>
+</table>
+<h2>FAQ</h2>
+<p><strong>Do I need a paid AI tool for this?</strong>
+No. Any free AI assistant that accepts pasted text can follow the prompt. The structure of the prompt — fixed commitments, available hours, the "if it does not fit" rule — matters far more than which tool you use.</p>
+<p><strong>What if my available hours change every week?</strong>
+Give a range and plan for the low end. The point is not to predict the week perfectly; it is to avoid promising more than the time you can protect.</p>
+<p><strong>Is it worth doing for a very short week?</strong>
+Yes, especially then. A week with two working days is exactly when it helps to see, in writing, what will not fit.</p>
+<p><strong>Should I ask the AI to plan personal tasks too?</strong>
+It helps to include fixed personal blocks so they are protected, but you do not need to list every personal errand. Plan the work that has commitments attached to it.</p>
+<h2>Closing</h2>
+<p>A simple AI workflow for weekly planning is less about automation and more about honesty: honest hours, honest priorities, honest capacity. Spend fifteen minutes on Sunday evening or Monday morning, let the AI arrange the week, then cut it back until it is something you can actually finish. Do that for a month and you will know your real capacity — which is the most useful number a freelancer can have.</p>
