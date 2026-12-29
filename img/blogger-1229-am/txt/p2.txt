@@ -1,0 +1,203 @@
+<div style="text-align:center;"><img alt="Coins sorted into two separate jars for business and personal money" height="675" src="https://gyeu9551.github.io/ainote/img/blogger-1229-am/separate-business-personal-money.jpg" style="max-width:100%;height:auto;" width="1200" /></div>
+<p>When you start freelancing, one checking account seems simpler. A client pays in, you buy groceries out, and the same card covers software subscriptions and dinner. The problem shows up later: at tax time, when you cannot say which expenses were business, or at the end of a good month, when you are not sure how much of the money is actually yours to spend.</p>
+<p>Separating business and personal money does not require a complex system. You need a small set of accounts with one clear job each, a rule for what gets paid from where, and a short weekly habit that keeps them from blurring. This guide walks through that setup step by step.</p>
+<blockquote>
+<p><strong>General information only:</strong> This article is general educational information about organizing finances, not tax, legal, or financial advice for your specific situation. Banking rules, tax requirements, and recordkeeping rules vary and can change. Check current guidance from the IRS (irs.gov) and your state tax authority, and consider speaking with a qualified tax professional or accountant about your own circumstances.</p>
+</blockquote>
+<h2>Why mixing money causes problems later</h2>
+<ul>
+<li><strong>You cannot tell profit from cash.</strong> A business account shows the money that actually belongs to the business. A mixed account only shows a balance, which can look healthy right before a tax bill arrives.</li>
+<li><strong>Expense records get messy.</strong> Business expenses are easier to find when every business transaction runs through one account or card.</li>
+<li><strong>It gets harder to pay yourself on purpose.</strong> With mixed money, "paying yourself" never really happens — you just spend from the same pool and hope it works out.</li>
+<li><strong>Mistakes are harder to spot.</strong> A duplicate subscription or a forgotten client refund disappears in a busy personal account.</li>
+</ul>
+<p>You do not have to incorporate a company or change how you are paid to fix this. Even a sole proprietor can open a separate checking account for business income and expenses.</p>
+<h2>A simple account structure</h2>
+<p>There is no single correct setup, but this four-part structure covers most freelancers and is easy to run.</p>
+<table>
+<thead>
+<tr>
+<th>Account</th>
+<th>Job</th>
+<th>What flows in</th>
+<th>What flows out</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Business checking</td>
+<td>Receive income and pay business expenses</td>
+<td>Client payments, refunds</td>
+<td>Software, contractors, business fees, transfers to other business accounts</td>
+</tr>
+<tr>
+<td>Tax / reserve savings</td>
+<td>Hold money that is already spoken for</td>
+<td>A set share of each payment (or a monthly transfer)</td>
+<td>Quarterly tax payments and annual business bills</td>
+</tr>
+<tr>
+<td>Personal checking</td>
+<td>Pay your household bills</td>
+<td>Your regular "paycheck" transfer from business checking</td>
+<td>Rent, groceries, utilities, personal spending</td>
+</tr>
+<tr>
+<td>Personal savings</td>
+<td>Short-term goals and emergency fund</td>
+<td>A set amount from each personal paycheck</td>
+<td>Emergencies and planned purchases</td>
+</tr>
+</tbody>
+</table>
+<p>A business credit card is optional. If you use one, keep it for business purchases only and pay it from the business checking account so the record stays in one place.</p>
+<h2>What to pay from where</h2>
+<p>The clearest rule is: <strong>if it is for the business, it comes from the business account; if it is for you, it comes from the personal account.</strong> A few common examples:</p>
+<table>
+<thead>
+<tr>
+<th>Expense</th>
+<th>Pay from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Software subscriptions used for client work</td>
+<td>Business checking</td>
+</tr>
+<tr>
+<td>Home internet (if you work from home)</td>
+<td>Personal checking, with the business-use share recorded for your records</td>
+</tr>
+<tr>
+<td>Contractor or subcontractor payments</td>
+<td>Business checking</td>
+</tr>
+<tr>
+<td>A laptop used only for business</td>
+<td>Business checking</td>
+</tr>
+<tr>
+<td>Groceries, rent, personal phone plan</td>
+<td>Personal checking</td>
+</tr>
+<tr>
+<td>A phone plan used for both</td>
+<td>Personal checking, with the business-use share noted</td>
+</tr>
+<tr>
+<td>Tax payments</td>
+<td>Tax / reserve savings</td>
+</tr>
+</tbody>
+</table>
+<p>When something is mixed-use, you do not need to split the transaction itself. Pay it from the personal account and note the business-use portion in your records; your tax professional can tell you how to treat it for your situation.</p>
+<h2>How to pay yourself</h2>
+<p>Paying yourself on purpose, on a schedule, is what makes the system work. A common approach:</p>
+<ol>
+<li><strong>Business income lands in business checking.</strong> Do not spend it from there yet.</li>
+<li><strong>Move the reserved share out first.</strong> As each payment arrives (or once a month), move the amount you have decided to hold for taxes and annual bills into the reserve savings account.</li>
+<li><strong>Transfer a regular paycheck to personal checking.</strong> Pick a date — for example, the 1st and 15th — and transfer a set amount that covers your baseline household budget.</li>
+<li><strong>Leave a buffer in business checking.</strong> A cushion of one to two months of business expenses prevents a late client payment from turning into a missed bill.</li>
+<li><strong>Adjust the paycheck, not the system, when income changes.</strong> In a slow month, lower the next transfer instead of stopping the whole routine.</li>
+</ol>
+<p>The exact share to reserve depends on your income, state, and tax situation — that is a question for a qualified tax professional, not a fixed percentage from an article.</p>
+<h2>Moving from a mixed account to separate accounts</h2>
+<p>If your money is currently mixed, you do not need to wait for a quiet month. Do it in one weekend:</p>
+<ol>
+<li><strong>Open the accounts.</strong> A business checking account and a savings account are enough to start. Check the bank's requirements for business accounts (they vary by bank and by how your business is registered).</li>
+<li><strong>List upcoming bills and transfers</strong> that are currently attached to the old account — subscriptions, automatic payments, and any deposits.</li>
+<li><strong>Move the business subscriptions and client payment details</strong> to the new business account or card.</li>
+<li><strong>Set a starting balance</strong> in the personal account that covers the rest of the month's household bills.</li>
+<li><strong>Close or stop using the mixed account</strong> for business once the switches have cleared. Keep its statements — do not delete old records.</li>
+</ol>
+<p>After the switch, check the new accounts once a week for the first month. Most surprises are a forgotten automatic payment from the old account.</p>
+<h2>A 15-minute weekly money routine</h2>
+<p>The accounts only stay separate if you look at them regularly. Once a week, on the same day:</p>
+<ul>
+<li>☐ Check business checking: which invoices were paid, which are still open</li>
+<li>☐ Move the reserved share for any new income into the tax / reserve account</li>
+<li>☐ Confirm the next paycheck transfer date and amount</li>
+<li>☐ Scan the business account for personal charges and fix them</li>
+<li>☐ Note any upcoming annual bills (insurance, software renewals, fees)</li>
+<li>☐ Put receipts or invoices you received this week into your records</li>
+</ul>
+<p>Once a month, add a 30-minute review: compare this month's business income and expenses, check the reserve balance, and adjust the next paycheck amount if needed.</p>
+<h2>Comparison: three ways to organize freelance money</h2>
+<table>
+<thead>
+<tr>
+<th>Setup</th>
+<th>How it works</th>
+<th>Strength</th>
+<th>Weakness</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One mixed account</td>
+<td>All income and spending in one account</td>
+<td>Simple to start</td>
+<td>Hard to separate business records; pay yourself is unclear; tax time is messy</td>
+<td>Only until the first client payment</td>
+</tr>
+<tr>
+<td>Two accounts (business + personal)</td>
+<td>Business income and expenses in one account; household in the other</td>
+<td>Clear separation; simple to run</td>
+<td>Taxes and annual bills still have to be tracked inside the business account</td>
+<td>New freelancers with steady expenses</td>
+</tr>
+<tr>
+<td>Four accounts (business, reserve, personal checking, personal savings)</td>
+<td>Each account has one job; pay yourself on a schedule</td>
+<td>Money is separated by purpose; slow months are easier; records are clean</td>
+<td>A little more setup; needs a weekly check-in</td>
+<td>Freelancers with variable income or several clients</td>
+</tr>
+</tbody>
+</table>
+<p>Many freelancers start with two accounts and add the reserve savings account before their first tax season. Adding accounts later is easy; the important part is that the business and household money never share a spending account again.</p>
+<h2>Common mistakes</h2>
+<table>
+<thead>
+<tr>
+<th>Mistake</th>
+<th>Better approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Using the business debit card for personal groceries "just this once"</td>
+<td>Pay personal expenses from the personal account; if you already mixed a charge, transfer the amount back and note it</td>
+</tr>
+<tr>
+<td>Treating the business account balance as spending money</td>
+<td>Only the amount you have transferred as your paycheck is yours to spend; the rest belongs to the business or to taxes</td>
+</tr>
+<tr>
+<td>Waiting until tax season to organize records</td>
+<td>Do the 15-minute weekly check; it is much easier than reconstructing a year</td>
+</tr>
+<tr>
+<td>Opening accounts at a bank without checking fees</td>
+<td>Compare monthly fees, minimum balances, and transfer limits before you choose</td>
+</tr>
+<tr>
+<td>Mixing a business credit card and personal card on the same account</td>
+<td>Use separate cards so every transaction has one clear owner</td>
+</tr>
+</tbody>
+</table>
+<h2>FAQ</h2>
+<p><strong>Do I need a separate business bank account if I am a sole proprietor?</strong>
+It is not always required, but it is strongly recommended. A separate account makes business income and expenses easy to identify and keeps your records clean. Check with your bank about its requirements and any fees.</p>
+<p><strong>Can I use my personal savings account as the tax reserve?</strong>
+You can, but a separate savings account makes it much harder to accidentally spend tax money. Many banks let you open an extra savings account online in a few minutes.</p>
+<p><strong>How much should I keep in the business account as a buffer?</strong>
+A common starting target is one to two months of business expenses. The right amount depends on how regular your income is and how late clients tend to pay — build it gradually from good months.</p>
+<p><strong>Does this setup change how I file taxes?</strong>
+It changes how easily you can find and document your income and expenses — it does not change the rules you file under. Follow current IRS and state guidance, and ask a qualified tax professional about your own situation.</p>
+<h2>Closing</h2>
+<p>Separating business and personal money is not about creating paperwork for its own sake. It is about being able to answer three questions at any time: how much did the business actually earn, how much is already spoken for, and how much can I pay myself. Four accounts with one job each, a transfer on set dates, and fifteen minutes a week are enough to make those answers obvious.</p>
