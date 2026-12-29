@@ -66,24 +66,28 @@
 <p>If a field has not been used once in a month, remove it. A five-column log you keep is far better than a twenty-column log you abandon.</p>
 <h2>Categories for a freelancer</h2>
 <p>Keep categories broad and few. Ten to fifteen is plenty; add a new one only when you have to.</p>
-<p><strong>Income categories</strong>
-- Client work
-- Retainer
-- Consulting or coaching
-- Royalties or licensing income
-- Other income</p>
-<p><strong>Common expense categories</strong>
-- Software and subscriptions
-- Equipment
-- Internet and phone
-- Payment processing fees
-- Contractors or subcontractors
-- Marketing and advertising
-- Education and books
-- Coworking or office costs
-- Travel for work
-- Professional services (accounting, legal)
-- Bank and card fees</p>
+<p><strong>Income categories</strong></p>
+<ul>
+<li>Client work</li>
+<li>Retainer</li>
+<li>Consulting or coaching</li>
+<li>Royalties or licensing income</li>
+<li>Other income</li>
+</ul>
+<p><strong>Common expense categories</strong></p>
+<ul>
+<li>Software and subscriptions</li>
+<li>Equipment</li>
+<li>Internet and phone</li>
+<li>Payment processing fees</li>
+<li>Contractors or subcontractors</li>
+<li>Marketing and advertising</li>
+<li>Education and books</li>
+<li>Coworking or office costs</li>
+<li>Travel for work</li>
+<li>Professional services (accounting, legal)</li>
+<li>Bank and card fees</li>
+</ul>
 <p>For income, recording the <strong>client name</strong> is more useful than a detailed category. It lets you see which clients bring in the most money with a single filter.</p>
 <h2>Three ways to keep the record, compared</h2>
 <table>
