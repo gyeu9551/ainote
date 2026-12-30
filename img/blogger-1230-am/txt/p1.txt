@@ -1,0 +1,268 @@
+<div style="text-align:center;"><img alt="Laptop showing an organized prompt card library on a tidy freelance desk" height="675" src="https://gyeu9551.github.io/ainote/img/blogger-1230-am/prompt-library-for-client-work.jpg" style="max-width:100%;height:auto;" width="1200" /></div>
+<p>Most freelancers write a good prompt once, get a useful result, and then lose it. Three weeks later the same kind of job comes around — a client update, a project brief, a set of meeting notes — and the prompt is buried in a chat history, a notes app, or a document nobody opens.</p>
+<p>A prompt library fixes that. It is not a pile of clever one-liners. It is a small, tested set of prompts arranged in the order you do your work, each with a note on when to use it. Once it exists, starting a familiar task takes seconds instead of twenty minutes of staring at a blank box.</p>
+<p>This guide shows how to build one for client work: how to organize it, what to write in each entry, and how to keep it from becoming a graveyard of prompts you never open.</p>
+<h2>Why a prompt library pays for itself</h2>
+<ul>
+<li><strong>You stop re-solving the same problem.</strong> Every prompt you rewrite is a small decision you make twice.</li>
+<li><strong>Your output gets more consistent.</strong> A client who sees the same clean structure in every update learns what to expect.</li>
+<li><strong>You get better at prompting.</strong> When prompts sit side by side, you can see which wording works and refine it deliberately.</li>
+<li><strong>It shortens the blank-page moment.</strong> Opening a saved prompt and filling in the blanks is easier than starting from nothing.</li>
+<li><strong>It makes handoffs possible.</strong> A virtual assistant or subcontractor can follow a stored prompt with your house rules attached.</li>
+</ul>
+<p>None of this needs special software. A spreadsheet, a notes app, or a plain document is enough to start.</p>
+<h2>Organize by job stage, not by tool</h2>
+<p>The most common mistake is sorting prompts into folders named after the AI tool ("ChatGPT prompts", "Gemini prompts"). Tools change; the work does not. Sort by the stage of client work instead, so you always know where to look next.</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Typical jobs</th>
+<th>Prompts you might store</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New enquiry</td>
+<td>First reply, qualification questions</td>
+<td>Enquiry reply draft, discovery call questions</td>
+</tr>
+<tr>
+<td>Proposal and scope</td>
+<td>Proposals, estimates, scope statements</td>
+<td>Proposal outline, scope change note</td>
+</tr>
+<tr>
+<td>Kickoff and planning</td>
+<td>Project brief, milestones, risks</td>
+<td>Project brief builder, kickoff checklist</td>
+</tr>
+<tr>
+<td>Doing the work</td>
+<td>Drafts, research summaries, reviews</td>
+<td>Draft outline, edit-for-tone, summary by audience</td>
+</tr>
+<tr>
+<td>Updates and reports</td>
+<td>Weekly updates, status summaries</td>
+<td>Weekly status update, risk and blocker note</td>
+</tr>
+<tr>
+<td>Closing and admin</td>
+<td>Invoice reminders, wrap-up, testimonials</td>
+<td>Polite payment reminder, project wrap-up summary</td>
+</tr>
+</tbody>
+</table>
+<p>Start with the two or three stages where you lose the most time. A library with eight good prompts used every week beats one with eighty that nobody remembers.</p>
+<h2>What makes a prompt reusable</h2>
+<p>A prompt that only works once is usually missing context that was in your head. A reusable prompt makes those inputs visible as slots you fill in each time. Most solid prompts contain the same six parts.</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What it does</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Role</td>
+<td>Tells the AI what perspective to take</td>
+<td>"You are a careful copy editor"</td>
+</tr>
+<tr>
+<td>Context slots</td>
+<td>Placeholders you replace each time</td>
+<td>[client name], [audience], [word limit]</td>
+</tr>
+<tr>
+<td>Task</td>
+<td>One clear instruction</td>
+<td>"Rewrite the draft below so it is plain and direct"</td>
+</tr>
+<tr>
+<td>Rules</td>
+<td>What to keep and what to avoid</td>
+<td>"Keep every number and date exactly as written"</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>The shape of the answer you want</td>
+<td>"Return a table with three columns"</td>
+</tr>
+<tr>
+<td>Unknowns rule</td>
+<td>What to do when information is missing</td>
+<td>"If a detail is not in the text, write 'not specified'"</td>
+</tr>
+</tbody>
+</table>
+<p>A simple reusable template looks like this:</p>
+<blockquote>
+<p>You are a [role]. I am preparing a [document type] for [client/audience]. Using the notes below, write [task]. Use [format]. Keep names, dates and numbers exactly as written. If something is missing, write "not specified" instead of guessing. Do not add facts that are not in the notes.</p>
+<p>Notes: [paste your notes here]</p>
+</blockquote>
+<p>The unknowns rule — the instruction to write "not specified" instead of filling gaps — is the one most people leave out, and the one that prevents the most embarrassing errors.</p>
+<h2>A template for each entry in your library</h2>
+<p>Each saved prompt should be a small, self-contained record. If it does not tell you when to use it, you will not use it.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What to write</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td>The job, not the tool</td>
+<td>Weekly client update — short version</td>
+</tr>
+<tr>
+<td>When to use</td>
+<td>The trigger</td>
+<td>Every Friday, for retainer clients</td>
+</tr>
+<tr>
+<td>Prompt</td>
+<td>The text with [slots]</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Defaults</td>
+<td>Values you almost always use</td>
+<td>Tone: plain, no exclamation marks</td>
+</tr>
+<tr>
+<td>Example output</td>
+<td>A good result to compare against</td>
+<td>Link or short sample</td>
+</tr>
+<tr>
+<td>Last reviewed</td>
+<td>Date you last checked it</td>
+<td>March 2026</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>What changed and why</td>
+<td>v2: added "max 150 words"</td>
+</tr>
+</tbody>
+</table>
+<p>The example output field matters more than it sounds. It is how you notice quality slipping — and how you explain the standard to a helper.</p>
+<h2>Where to keep it</h2>
+<p>Any tool you already open daily will work. Pick one and keep everything in a single place.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Strength</th>
+<th>Watch out for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spreadsheet</td>
+<td>Easy filters by stage; good for slots and examples</td>
+<td>Long prompt text is awkward to read in a cell</td>
+</tr>
+<tr>
+<td>Notes app</td>
+<td>Fast to search; good on phone</td>
+<td>Stages can blur unless you use tags or folders</td>
+</tr>
+<tr>
+<td>Single document</td>
+<td>Easy to read and format</td>
+<td>Gets long; needs a clear table of contents</td>
+</tr>
+<tr>
+<td>Task or project tool</td>
+<td>Lives next to the work</td>
+<td>Prompt text can get buried in task fields</td>
+</tr>
+</tbody>
+</table>
+<p>Whatever you choose, add the stage name at the start of each entry ("Kickoff — Project brief builder"). Then a simple search for "kickoff" surfaces everything you need on that day.</p>
+<h2>Naming and versions</h2>
+<p>Keep names short and job-based, and add a version number only when you change the prompt in a way you would notice.</p>
+<ul>
+<li><code>weekly-update-short</code></li>
+<li><code>proposal-outline-v2</code></li>
+<li><code>scope-change-reply</code></li>
+</ul>
+<p>When you change a prompt, do not overwrite the old one silently. Copy it to the next version and keep the previous entry for a month. If the new version performs worse on real work, you can go back without rewriting it from memory.</p>
+<h2>Five prompts to build first</h2>
+<p>If you are starting from zero, these five cover most of the routine writing a freelancer does. Each one is a starting point — adapt it as you learn what works.</p>
+<ol>
+<li><strong>Weekly client update</strong> — progress, next steps, blockers, and anything you need from the client.</li>
+<li><strong>Project brief builder</strong> — turns call notes into scope, deliverables, milestones and assumptions. For a full walkthrough, see <a href="https://workflowkit-notes.blogspot.com/2026/12/project-brief-free-ai-workflow.html">How to Write a Clear Project Brief With AI</a>.</li>
+<li><strong>Proposal outline</strong> — structures a proposal from the client's problem to the price. A step-by-step version is in <a href="https://workflowkit-notes.blogspot.com/2026/12/client-proposal-free-ai-workflow.html">How to Draft Client Proposals in Half the Time With Free AI</a>.</li>
+<li><strong>Tone edit</strong> — rewrites your draft to be plainer, shorter, or warmer without changing facts.</li>
+<li><strong>Polite payment reminder</strong> — a short, neutral follow-up for an overdue invoice.</li>
+</ol>
+<p>Write each one from a real job you did last week. Prompts born from real work get used; prompts copied from listicles usually do not.</p>
+<h2>How to test and refine a prompt</h2>
+<p>A prompt is not finished when it reads well. It is finished when you have run it on real input and checked the result.</p>
+<ol>
+<li>Run the prompt on last week's actual notes or draft.</li>
+<li>Mark what was wrong: missing facts, wrong tone, a format you had to fix by hand.</li>
+<li>Change <strong>one thing</strong> in the prompt — a rule, an example, or the format.</li>
+<li>Run it again on the same input and compare.</li>
+<li>Save the better version with a short note on what changed and why.</li>
+</ol>
+<p>Keep a one-line changelog at the bottom of the entry. Future you will wonder why a certain rule exists; the note will say.</p>
+<h2>Privacy and client data</h2>
+<p>A prompt library often holds details from real client work, so treat it like any other work document.</p>
+<ul>
+<li>Keep client names, prices and personal details out of the saved prompt itself — use slots like [client] and keep the filled-in version out of the library.</li>
+<li>Check your AI tool's data and training settings before pasting anything confidential.</li>
+<li>Follow any confidentiality terms in your client contract; when in doubt, ask the client or strip the details.</li>
+<li>Do not store passwords, account numbers or identification documents inside prompt entries.</li>
+<li>Review whatever the AI produces before it reaches a client. The prompt is a starting point, not a substitute for your judgment.</li>
+</ul>
+<h2>A 10-minute monthly tidy</h2>
+<p>A library dies when it grows without review. Once a month, open it with a timer set for ten minutes and do four things:</p>
+<ol>
+<li><strong>Delete</strong> prompts you have not used since the last review.</li>
+<li><strong>Promote</strong> the two or three you use most to the top of your list.</li>
+<li><strong>Update</strong> any prompt that has a stale example or an out-of-date detail.</li>
+<li><strong>Add</strong> one new prompt from a job you did recently that took too long.</li>
+</ol>
+<p>That is the whole maintenance routine. Small and regular keeps the library honest.</p>
+<h2>Common mistakes</h2>
+<p><strong>Organizing by tool.</strong> A prompt for writing client updates works in any assistant. Name it by the job.</p>
+<p><strong>Saving a prompt before it has been tested.</strong> Copying a prompt that produced one lucky answer locks in habits you have not checked.</p>
+<p><strong>Writing prompts that depend on memory.</strong> If a reusable prompt needs a fact you only know in your head, it is not reusable. Add a slot.</p>
+<p><strong>Keeping everything.</strong> A library with fifty prompts you never open is just another place to search. Delete without guilt.</p>
+<p><strong>Forgetting the example output.</strong> Without a sample, you lose the reference for what good looks like — and you cannot hand the prompt to anyone else.</p>
+<p><strong>Skipping the review before sending.</strong> The rules and slots reduce mistakes; they do not remove them. Read the output against the source before it goes to a client.</p>
+<h2>Checklist — build your prompt library this week</h2>
+<ul>
+<li>☐ Choose one place to store prompts (spreadsheet, notes app, or document)</li>
+<li>☐ List the stages of your client work and put them in order</li>
+<li>☐ Pick the two stages where you lose the most time</li>
+<li>☐ Write three prompts from real jobs you did in the last month</li>
+<li>☐ Add the six parts: role, slots, task, rules, format, unknowns rule</li>
+<li>☐ Add an "example output" and "last reviewed" field to each entry</li>
+<li>☐ Save the prompts with stage-based names and a version number</li>
+<li>☐ Run each prompt once on real input and fix one thing</li>
+<li>☐ Add the privacy rule: no client-identifying details in the saved prompt</li>
+<li>☐ Put a 10-minute monthly review on your calendar</li>
+</ul>
+<h2>FAQ</h2>
+<p><strong>Do I need a paid AI tool to use a prompt library?</strong>
+No. The library is just text you store yourself. Any assistant that accepts pasted text can run the prompts.</p>
+<p><strong>How many prompts should I start with?</strong>
+Three to five. Pick the tasks you repeat most often, such as a weekly update, a brief, or a tone edit, and add more only when a new task actually comes up.</p>
+<p><strong>Should the prompts be in one language or two?</strong>
+Write prompts in the language of the output you want. If you work with clients in two languages, keep two versions and label them clearly.</p>
+<p><strong>What if a prompt stops working after an AI tool update?</strong>
+Test it on one real input again and adjust one rule at a time. Models change their wording, so minor edits like "use short sentences" or "show a table" often restore the result you expect.</p>
+<p><strong>Can I share my library with a subcontractor?</strong>
+Yes — that is one of its main benefits. Share the prompt text and the example output, but keep client-confidential details out of anything you send.</p>
+<h2>Start with one prompt from last week</h2>
+<p>You do not need to design a perfect system. Choose one task you repeated last week, write the prompt you wish you had saved, test it once, and put it in one folder or sheet. Add one prompt a week for a month and you will have a small library that carries most of your routine client writing. The goal is simple: the next time the same job appears, you open the library instead of a blank page.</p>
