@@ -180,7 +180,7 @@
 </ul>
 <p>Give the plan a trigger date — "from the first Monday in January until the last Friday in February" — so it is a temporary rule, not a vague mood.</p>
 <h2>5. Do not stop tax set-asides</h2>
-<p>A common mistake in a slow month is skipping the tax set-aside, because "there is no money." The problem comes later: tax business pay a percentage of the income you actually received, so the safest approach is to set aside a share of every payment as it arrives and keep that rule in both busy and slow months.</p>
+<p>A common mistake in a slow month is skipping the tax set-aside, because "there is no money." The problem comes later: tax bills are based on the income you actually received, so the safest approach is to set aside a share of every payment as it arrives and keep that rule in both busy and slow months.</p>
 <p>That habit is easier if you have a separate tax account and a simple spreadsheet (the <a href="https://smartbudget-lab.blogspot.com/2026/12/freelancer-quarterly-estimated-taxes-spreadsheet.html">quarterly estimated taxes guide</a> covers the calendar and the system). In a slow month your set-aside naturally falls because your income falls — you do not need to make a dramatic decision.</p>
 <h2>6. Build a slow-month cushion in your busy months</h2>
 <p>The most reliable way to survive a slow month is to save for it during the good ones. Unlike an emergency fund, which is for unexpected costs, a slow-month cushion is for a predictable dip.</p>
